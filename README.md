@@ -288,7 +288,7 @@ Containerized Java applications using multistage builds and automated Linux conf
 
 ## Professional Certifications
 
-[![CKAD](https://img.shields.io/badge/CNCF-CKAD-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.cncf.io/training/certification/ckad/)
+[![CKAD](https://img.shields.io/badge/CNCF-CKAD-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)](https://www.udemy.com/certificate/UC-29d031ef-5a1f-42fa-ae4d-0098b45ba95e/)
 [![Google Cloud DevOps](https://img.shields.io/badge/Google_Cloud-Cloud_DevOps_Engineer-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)](https://www.credly.com/badges/a56af882-c265-48ec-9690-3d7a3ecc1834/public_url)
 [![Azure DevOps Expert](https://img.shields.io/badge/Microsoft-DevOps_Engineer_Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/gitansh16k/EA3C033E0488D2F0)
 
