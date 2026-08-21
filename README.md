@@ -126,69 +126,59 @@ I contribute to CNCF ecosystem projects including **Backstage**, **ArgoCD**, **P
 <table>
 <thead>
 <tr>
-<th width="50%" align="left">Developer Platform</th>
-<th width="50%" align="left">Kubernetes Infrastructure</th>
+<th width="50%" align="left">Zero-Trust Cloud Networking</th>
+<th width="50%" align="left">Serverless File Platform</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td width="50%" valign="top">
-
 <p>
-  <img src="https://img.shields.io/badge/Kubernetes-Secure_SonarQube_Platform-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Secure SonarQube Platform">
+  <img src="https://img.shields.io/badge/AWS-Zero_Trust_EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white" alt="Zero-Trust AWS EKS VPN">
 </p>
-
-<p><strong>Secure SonarQube Platform on GKE</strong></p>
-
+<p><strong>Enterprise Zero-Trust AWS EKS VPN</strong></p>
 <p>
-  Self-hosted code-quality platform with Kubernetes-native secret management and controlled enterprise access.
+  Fully private EKS cluster with no public API endpoint, secured behind a mutual TLS Client VPN, with Terraform-managed PKI and KMS-encrypted secrets, entirely as code.
 </p>
-
-<p>
-  <code>GCP</code>
-  <code>GKE</code>
-  <code>Kubernetes</code>
-  <code>Helm</code>
-  <code>SonarQube</code>
-  <code>External Secrets Operator</code>
-  <code>Gateway API</code>
-  <code>Cloud Armor</code>
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Production-Platform-15803D?style=flat-square" alt="Production platform">
-</p>
-
-</td>
-<td width="50%" valign="top">
-
-<p>
-  <img src="https://img.shields.io/badge/Kubernetes-AWS_KOPS-FF9900?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes on AWS">
-</p>
-
-<p><strong>Kubernetes on AWS</strong></p>
-
-<p>
-  Terraform-provisioned AWS infrastructure with Route 53, S3-backed KOPS state, and multi-zone Kubernetes deployment.
-</p>
-
 <p>
   <code>AWS</code>
-  <code>Kubernetes</code>
-  <code>KOPS</code>
+  <code>EKS</code>
   <code>Terraform</code>
-  <code>EC2</code>
-  <code>Route 53</code>
-  <code>S3</code>
-  <code>Linux</code>
+  <code>Client VPN</code>
+  <code>Mutual TLS</code>
+  <code>KMS</code>
+  <code>Zero Trust</code>
 </p>
-
 <p>
-  <a href="https://github.com/GitanshKapoor/Kubernetes-Cluster-Deployment-Using-KOPS-and-Terraform">
-    <img src="https://img.shields.io/badge/View-Repository-0369A1?style=flat-square&logo=github&logoColor=white" alt="View Kubernetes on AWS repository">
+  <a href="https://github.com/GitanshKapoor/enterprise-zero-trust-aws-eks-vpn">
+    <img src="https://img.shields.io/badge/View-Repository-0369A1?style=flat-square&logo=github&logoColor=white" alt="View Enterprise Zero-Trust AWS EKS VPN repository">
   </a>
 </p>
-
+</td>
+<td width="50%" valign="top">
+<p>
+  <img src="https://img.shields.io/badge/Azure-Serverless_File_Sharing-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Serverless File Platform">
+</p>
+<p><strong>Azure Serverless File Platform</strong></p>
+<p>
+  Event-driven file-sharing platform supporting large uploads with controlled, time-limited access and automated delivery.
+</p>
+<p>
+  <code>Azure Functions</code>
+  <code>Blob Storage</code>
+  <code>SAS</code>
+  <code>GitHub Actions</code>
+  <code>Serverless</code>
+  <code>Event-Driven Architecture</code>
+</p>
+<p>
+  <a href="https://drive.google.com/file/d/1RAF1fUWKxzjEoLlvOhPS6Mpe7MvsUaBH/view?usp=sharing">
+    <img src="https://img.shields.io/badge/View-Architecture-0078D4?style=flat-square&logo=diagramsdotnet&logoColor=white" alt="View Azure Serverless File Platform architecture">
+  </a>
+  <a href="https://github.com/GitanshKapoor/peer-file-share">
+    <img src="https://img.shields.io/badge/View-Repository-0369A1?style=flat-square&logo=github&logoColor=white" alt="View peer-file-share repository">
+  </a>
+</p>
 </td>
 </tr>
 </tbody>
@@ -204,6 +194,16 @@ Automated CVE impact assessment and Jira ticket creation across more than 200 de
 `GitHub Actions` `Gemma` `Jira` `Python` `DevSecOps` `CVE Automation`
 
 ![Production Work](https://img.shields.io/badge/Production-Work-15803D?style=flat-square)
+
+---
+
+### Secure SonarQube Platform on GKE
+
+Self-hosted code-quality platform with Kubernetes-native secret management and controlled enterprise access.
+
+`GCP` `GKE` `Kubernetes` `Helm` `SonarQube` `External Secrets Operator` `Gateway API` `Cloud Armor`
+
+![Production Platform](https://img.shields.io/badge/Production-Platform-15803D?style=flat-square)
 
 ---
 
@@ -237,13 +237,13 @@ AWS hosts provisioned with Terraform and configured through an Ansible controlle
 
 ---
 
-### Azure Serverless File Platform
+### Kubernetes on AWS (KOPS)
 
-Event-driven file-sharing platform supporting large uploads with controlled, time-limited access and automated delivery.
+Terraform-provisioned AWS infrastructure with Route 53, S3-backed KOPS state, and multi-zone Kubernetes deployment.
 
-`Azure Functions` `Blob Storage` `Logic Apps` `SAS` `GitHub Actions` `Serverless` `Event-Driven Architecture`
+`AWS` `Kubernetes` `KOPS` `Terraform` `EC2` `Route 53` `S3` `Linux`
 
-[![View Architecture](https://img.shields.io/badge/View-Architecture-0078D4?style=flat-square&logo=diagramsdotnet&logoColor=white)](https://drive.google.com/file/d/1RAF1fUWKxzjEoLlvOhPS6Mpe7MvsUaBH/view?usp=sharing) [![View Repository](https://img.shields.io/badge/View-Repository-0369A1?style=flat-square&logo=github&logoColor=white)](https://github.com/GitanshKapoor/peer-file-share)
+[![View Repository](https://img.shields.io/badge/View-Repository-0369A1?style=flat-square&logo=github&logoColor=white)](https://github.com/GitanshKapoor/Kubernetes-Cluster-Deployment-Using-KOPS-and-Terraform)
 
 ---
 
