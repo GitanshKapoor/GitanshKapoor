@@ -28,6 +28,7 @@ I contribute to CNCF ecosystem projects including **Backstage**, **ArgoCD**, **P
 ![Deployments](https://img.shields.io/badge/44%25-Faster_Deployments-0369A1?style=for-the-badge)
 ![Compute Cost](https://img.shields.io/badge/37%25-Lower_Compute_Cost-0F766E?style=for-the-badge)
 ![Availability](https://img.shields.io/badge/99.9%25-Platform_Availability-15803D?style=for-the-badge)
+![Runner Cost](https://img.shields.io/badge/89%25-GitLab_CI%2FCD_Runner_Cost_Reduced-7C3AED?style=for-the-badge)
 
 ## Cloud-Native Stack
 
