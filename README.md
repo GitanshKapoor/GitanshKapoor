@@ -42,7 +42,7 @@ I contribute to CNCF ecosystem projects including **Backstage**, **ArgoCD**, **P
 
 ### CI/CD, GitOps and Collaboration
 
-<img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins,githubactions&theme=dark&perline=5" alt="GitHub Actions, Jenkins, Git, GitHub and GitLab"> <img src="./MADO.png" width="48" height="48" alt="Azure DevOps" title="Azure DevOps"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" width="47" height="47" alt="Argo CD" title="Argo CD">
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,jenkins,githubactions&theme=dark&perline=5" alt="GitHub Actions, Jenkins, Git, GitHub and GitLab"> <img src="./MADO.png" width="48" height="48" alt="Azure DevOps" title="Azure DevOps"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" width="47" height="47" alt="Argo CD" title="Argo CD"> <img src="https://docs.kargo.io/img/kargo.png" width="47" height="47" alt="Kargo" title="Kargo">
 
 ### Observability, Logging and Security
 
