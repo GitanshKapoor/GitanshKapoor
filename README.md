@@ -46,7 +46,7 @@ I contribute to CNCF ecosystem projects including **Backstage**, **ArgoCD**, **P
 
 ### Observability, Logging and Security
 
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&theme=dark&perline=3" alt="Prometheus, Grafana and Elasticsearch"> <img src="./OpenTelemetry.png" width="46" height="46" alt="OpenTelemetry" title="OpenTelemetry"> <img src="./SonarQube.png" width="46" height="46" alt="SonarQube" title="SonarQube"> <img src="./Trivy.png" width="46" height="46" alt="Trivy" title="Trivy">
+<img src="https://skillicons.dev/icons?i=prometheus,grafana&theme=dark&perline=3" alt="Prometheus and Grafana"> <img src="https://cdn.brandfetch.io/idRKAFOKVG/theme/dark/symbol.svg?c=1dxbfHSJFAPEGdCLU4o5B" width="47" height="47" alt="Trivy" title="Elastic"> <img src="./OpenTelemetry.png" width="46" height="46" alt="OpenTelemetry" title="OpenTelemetry"> <img src="./SonarQube.png" width="46" height="46" alt="SonarQube" title="SonarQube"> <img src="./Trivy.png" width="46" height="46" alt="Trivy" title="Trivy"> <img src="https://kyverno.io/_astro/kyverno-logo.BuVpk0lF.svg" width="47" height="47" alt="Kyverno" title="Kyverno">
 
 ### Scripting, APIs, Web Servers and Data
 
