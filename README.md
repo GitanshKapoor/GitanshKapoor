@@ -294,7 +294,7 @@ Containerized Java applications using multistage builds and automated Linux conf
 [![Azure DevOps Expert](https://img.shields.io/badge/Microsoft-DevOps_Engineer_Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-us/gitansh16k/EA3C033E0488D2F0)
 
 [![Terraform Associate](https://img.shields.io/badge/HashiCorp-Terraform_Associate-844FBA?style=for-the-badge&logo=terraform&logoColor=white)](https://www.credly.com/badges/ac5661c6-df85-4e1f-a0e8-725f12e6c6c5/public_url)
-[![GitHub Actions](https://img.shields.io/badge/GitHub-Actions_Certified-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://www.credly.com/go/cOfRj0zn)
+[![GitHub Actions](https://img.shields.io/badge/GitHub-Actions_Certified-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)](https://www.credly.com/badges/bf5d48f2-2f5f-4277-aff2-23e37da4f633)
 
 ## Let's Connect
 
